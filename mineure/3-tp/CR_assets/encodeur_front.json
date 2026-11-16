@@ -1,0 +1,22 @@
+{
+  "title": "Détection de front sur le signal A",
+  "nodes": [
+    {"id": "A", "type": "input", "text": "A", "x": 1, "y": -0.5},
+    {"id": "EN", "type": "input", "text": "EN", "x": 1, "y": -6.5},
+    {"id": "CLK", "type": "input", "text": "CLK", "x": 1, "y": -7.5},
+    {"id": "RST", "type": "input", "text": "RST", "x": 1, "y": -8.5},
+    {"id": "f1", "type": "dff", "x": 4, "y": 0, "props": {"reset": true, "set": false, "qbar": false}},
+    {"id": "f2", "type": "dff", "x": 9, "y": 0, "props": {"reset": true, "set": false, "qbar": false}},
+    {"id": "X1", "type": "xor2", "x": 16, "y": 2},
+    {"id": "F", "type": "output", "text": "front A", "x": 22, "y": 2}
+  ],
+  "nets": [
+    ["A.p", "f1.D"],
+    {"pins": ["f1.Q", "f2.D", "X1.in1"], "x": 8},
+    {"pins": ["f2.Q", "X1.in2"], "x": 14},
+    ["X1.out", "F.p"],
+    {"pins": ["EN.p", "f1.EN", "f2.EN"], "bus": -6.5, "jog": {"f1.EN": 2, "f2.EN": 7.5}},
+    {"pins": ["CLK.p", "f1.CLK", "f2.CLK"], "bus": -7.5},
+    {"pins": ["RST.p", "f1.R", "f2.R"], "bus": -8.5}
+  ]
+}

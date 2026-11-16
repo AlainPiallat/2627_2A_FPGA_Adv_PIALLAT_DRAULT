@@ -1,0 +1,30 @@
+{
+  "title": "Mémorisation des pixels : mémoire dual port",
+  "nodes": [
+    {"id": "ENCG", "type": "block", "text": "Encodeur\ngauche", "x": 2, "y": 14, "w": 5.5, "h": 3, "right": ["x"], "out": ["x"]},
+    {"id": "ENCD", "type": "block", "text": "Encodeur\ndroit", "x": 2, "y": 9, "w": 5.5, "h": 3, "right": ["y"], "out": ["y"]},
+    {"id": "ADA", "type": "block", "text": "x·480 + y", "x": 12, "y": 14, "w": 4, "h": 3, "left": ["x", "y"], "right": ["adr"], "out": ["adr"]},
+    {"id": "DATA", "type": "input", "text": "donnée (0 ou 255)", "x": 11, "y": 3},
+    {"id": "WE", "type": "input", "text": "écriture", "x": 11, "y": 1},
+    {"id": "CKA", "type": "input", "text": "clk 50 MHz", "x": 22, "y": 19},
+    {"id": "CKB", "type": "input", "text": "clk 27 MHz", "x": 22, "y": 21.5},
+    {"id": "RAM", "type": "block", "text": "dpram\n720×480 mots\nde 8 bits", "x": 26, "y": 14, "w": 9, "h": 8,
+     "left": ["addr_a", "data_a", "we_a"], "right": ["addr_b", "q_b"], "top": ["clk_a", "clk_b"], "out": ["q_b"]},
+    {"id": "ADB", "type": "block", "text": "x·480 + y", "x": 42, "y": 14.5, "w": 4, "h": 4, "left": ["adr"], "right": ["x", "y"], "out": ["adr"]},
+    {"id": "HDMI", "type": "block", "text": "Contrôleur\nHDMI", "x": 52, "y": 16, "w": 6, "h": 6, "left": ["x_counter", "y_counter"], "out": ["x_counter", "y_counter"]},
+    {"id": "PIX", "type": "output", "text": "pixel lu (vers o_hdmi_tx_d)", "x": 41, "y": 8}
+  ],
+  "nets": [
+    {"pins": ["ENCG.x", "ADA.x"], "x": 9.5},
+    {"pins": ["ENCD.y", "ADA.y"], "x": 10.5},
+    {"pins": ["ADA.adr", "RAM.addr_a"], "x": 21},
+    {"pins": ["DATA.p", "RAM.data_a"], "x": 23},
+    {"pins": ["WE.p", "RAM.we_a"], "x": 24},
+    {"pins": ["CKA.p", "RAM.clk_a"], "x": 29},
+    {"pins": ["CKB.p", "RAM.clk_b"], "x": 32},
+    {"pins": ["ADB.adr", "RAM.addr_b"], "x": 38},
+    {"pins": ["HDMI.x_counter", "ADB.x"], "x": 50},
+    {"pins": ["HDMI.y_counter", "ADB.y"], "x": 49},
+    {"pins": ["RAM.q_b", "PIX.p"], "x": 38}
+  ]
+}

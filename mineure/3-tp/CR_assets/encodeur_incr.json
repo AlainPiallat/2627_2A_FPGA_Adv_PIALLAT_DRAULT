@@ -1,0 +1,28 @@
+{
+  "title": "Détection d'incrément de l'encodeur (voie A, voie B de validation)",
+  "nodes": [
+    {"id": "A", "type": "input", "text": "A", "x": 1, "y": -0.5},
+    {"id": "B", "type": "input", "text": "B", "x": 1, "y": 6.25},
+    {"id": "EN", "type": "input", "text": "EN", "x": 1, "y": -6.5},
+    {"id": "CLK", "type": "input", "text": "CLK", "x": 1, "y": -7.5},
+    {"id": "RST", "type": "input", "text": "RST", "x": 1, "y": -8.5},
+    {"id": "f1", "type": "dff", "x": 4, "y": 0, "props": {"reset": true, "set": false, "qbar": false}},
+    {"id": "f2", "type": "dff", "x": 9, "y": 0, "props": {"reset": true, "set": false, "qbar": false}},
+    {"id": "X1", "type": "xor2", "x": 17, "y": 6},
+    {"id": "X2", "type": "xor2", "x": 17, "y": 2},
+    {"id": "A1", "type": "and2", "x": 24, "y": 4},
+    {"id": "INCR", "type": "output", "text": "incr", "x": 30, "y": 4}
+  ],
+  "nets": [
+    ["A.p", "f1.D"],
+    {"pins": ["f1.Q", "f2.D", "X1.in2", "X2.in1"], "x": 8},
+    {"pins": ["f2.Q", "X2.in2"], "x": 15},
+    {"pins": ["B.p", "X1.in1"], "x": 16},
+    {"pins": ["X1.out", "A1.in1"], "x": 21},
+    {"pins": ["X2.out", "A1.in2"], "x": 22},
+    ["A1.out", "INCR.p"],
+    {"pins": ["EN.p", "f1.EN", "f2.EN"], "bus": -6.5, "jog": {"f1.EN": 2, "f2.EN": 7.5}},
+    {"pins": ["CLK.p", "f1.CLK", "f2.CLK"], "bus": -7.5},
+    {"pins": ["RST.p", "f1.R", "f2.R"], "bus": -8.5}
+  ]
+}
