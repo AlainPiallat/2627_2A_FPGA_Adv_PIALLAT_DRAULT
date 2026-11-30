@@ -1,0 +1,21 @@
+CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj: \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/src/intel_fpga_platform_api_niosv.c \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/intel_fpga_platform_api.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_api_niosv.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/./system.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/./linker.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdarg.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdbool.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_msg.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdint.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdint.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_intsup.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/intel_fpga_platform.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_niosv.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_dfl.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_inf.h

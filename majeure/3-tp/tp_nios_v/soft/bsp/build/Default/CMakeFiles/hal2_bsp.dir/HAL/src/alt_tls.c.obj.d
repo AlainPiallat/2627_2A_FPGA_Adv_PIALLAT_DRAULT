@@ -1,0 +1,25 @@
+CMakeFiles/hal2_bsp.dir/HAL/src/alt_tls.c.obj: \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/src/alt_tls.c \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdint.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdint.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_intsup.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/string.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_locale.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/strings.h \
+ /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/string.h \
+ /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_tls.h

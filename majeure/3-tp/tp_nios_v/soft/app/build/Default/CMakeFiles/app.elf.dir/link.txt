@@ -1,0 +1,1 @@
+/home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc -g -march=rv32i -mabi=ilp32 -nostdlib CMakeFiles/app.elf.dir/main.c.obj -o app.elf  -T /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/linker.x -nostdlib -Wl,--start-group bsp/libhal2_bsp.a -lc -lstdc++ -lgcc -lm -Wl,--end-group
