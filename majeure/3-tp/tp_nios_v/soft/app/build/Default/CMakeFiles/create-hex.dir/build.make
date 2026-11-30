@@ -70,7 +70,7 @@ CMakeFiles/create-hex: onchip_memory2_0.hex
 
 onchip_memory2_0.hex: app.elf
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/app/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Creating onchip_memory2_0.hex."
-	elf2hex app.elf -o onchip_memory2_0.hex -b 0x00010000 -w 32 -e 0x00010FFF -r 4
+	elf2hex app.elf -o onchip_memory2_0.hex -b 0x00000000 -w 32 -e 0x0001FFFF -r 4
 
 CMakeFiles/create-hex.dir/codegen:
 .PHONY : CMakeFiles/create-hex.dir/codegen

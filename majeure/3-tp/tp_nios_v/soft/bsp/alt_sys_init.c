@@ -4,7 +4,7 @@
  * Machine generated for CPU 'intel_niosv_m_0' in SOPC Builder design 'nios'
  * SOPC Builder design path: ../../sopc/nios.sopcinfo
  *
- * Generated: Mon Nov 30 09:48:02 CET 2026
+ * Generated: Mon Nov 30 11:43:25 CET 2026
  */
 
 /*

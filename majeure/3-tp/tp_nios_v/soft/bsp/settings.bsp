@@ -2,12 +2,12 @@
 <sch:Settings xmlns:sch="http://www.altera.com/embeddedsw/bsp/schema">
         <BspType>hal2</BspType>
         <BspVersion>default</BspVersion>
-        <BspGeneratedTimeStamp>Nov 30, 2026 9:48:01 AM</BspGeneratedTimeStamp>
-        <BspGeneratedUnixTimeStamp>1796028481720</BspGeneratedUnixTimeStamp>
+        <BspGeneratedTimeStamp>Nov 30, 2026 11:43:24 AM</BspGeneratedTimeStamp>
+        <BspGeneratedUnixTimeStamp>1796035404561</BspGeneratedUnixTimeStamp>
         <BspGeneratedLocation>/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp</BspGeneratedLocation>
         <BspSettingsFile>/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/settings.bsp</BspSettingsFile>
         <SopcDesignFile>../../sopc/nios.sopcinfo</SopcDesignFile>
-        <SystemFileHash>23a7ce97e5487e63dd358e248d5fd38e1d1d889c68cc2ad29060f8b51691b9d6</SystemFileHash>
+        <SystemFileHash>1b64e65141582b15df39c21b6cd32de22c5f1832df6764451f1e8f18a1cdaa5</SystemFileHash>
         <JdiFile>default</JdiFile>
         <Cpu>intel_niosv_m_0</Cpu>
         <SchemaVersion>1.9</SchemaVersion>
@@ -600,32 +600,32 @@
                 <Group xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
         </Setting>
         <MemoryMap>
+                <slaveDescriptor>onchip_memory2_0</slaveDescriptor>
+                <addressRange>0x00000000 - 0x0001FFFF</addressRange>
+                <addressSpan>131072</addressSpan>
+                <attributes>memory</attributes>
+        </MemoryMap>
+        <MemoryMap>
                 <slaveDescriptor>intel_niosv_m_0_dm_agent</slaveDescriptor>
-                <addressRange>0x00000000 - 0x0000FFFF</addressRange>
+                <addressRange>0x00020000 - 0x0002FFFF</addressRange>
                 <addressSpan>65536</addressSpan>
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
-                <slaveDescriptor>onchip_memory2_0</slaveDescriptor>
-                <addressRange>0x00010000 - 0x00010FFF</addressRange>
-                <addressSpan>4096</addressSpan>
-                <attributes>memory</attributes>
-        </MemoryMap>
-        <MemoryMap>
                 <slaveDescriptor>intel_niosv_m_0_timer_sw_agent</slaveDescriptor>
-                <addressRange>0x00011000 - 0x0001103F</addressRange>
+                <addressRange>0x00030000 - 0x0003003F</addressRange>
                 <addressSpan>64</addressSpan>
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
                 <slaveDescriptor>pio_0</slaveDescriptor>
-                <addressRange>0x00011040 - 0x0001104F</addressRange>
+                <addressRange>0x00030040 - 0x0003004F</addressRange>
                 <addressSpan>16</addressSpan>
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
                 <slaveDescriptor>jtag_uart_0</slaveDescriptor>
-                <addressRange>0x00011050 - 0x00011057</addressRange>
+                <addressRange>0x00030050 - 0x00030057</addressRange>
                 <addressSpan>8</addressSpan>
                 <attributes>printable</attributes>
         </MemoryMap>
