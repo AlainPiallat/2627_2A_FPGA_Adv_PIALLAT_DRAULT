@@ -7,7 +7,8 @@ end entity encodeur_tb;
 
 architecture rtl of encodeur_tb is
 
-    constant N : positive := 4;
+    -- Valeur qui n'est pas une puissance de 2, pour tester les deux rebouclages
+    constant N : positive := 7;
 
     signal tb_i_ch_a : std_logic;
     signal tb_i_ch_b : std_logic;
@@ -16,8 +17,8 @@ architecture rtl of encodeur_tb is
     signal tb_i_en   : std_logic;
     signal tb_i_rst  : std_logic;
 
-    signal tb_o_int  : std_logic_vector(N-1 downto 0);
-    signal tb_o_int_expected : std_logic_vector(N-1 downto 0);
+    signal tb_o_int  : natural range 0 to N - 1;
+    signal tb_o_int_expected : natural range 0 to N - 1;
 
     signal tb_fin : std_logic := '0';
 begin
@@ -105,24 +106,24 @@ begin
     -- expected output generation
     process
     begin
-        tb_o_int_expected <= (others => '0');
+        tb_o_int_expected <= 0;
         wait for 30 ns;
         for i in 0 to 3 loop
-            tb_o_int_expected <= std_logic_vector(to_unsigned(2*i+1, N));
+            tb_o_int_expected <= (2*i+1) mod N;
             wait for 20 ns;
-            tb_o_int_expected <= std_logic_vector(to_unsigned(2*(i+1), N));
+            tb_o_int_expected <= (2*(i+1)) mod N;
             wait for 20 ns;
         end loop;
 
-        tb_o_int_expected <= std_logic_vector(to_unsigned(7, N));
+        tb_o_int_expected <= 0;
         wait for 20 ns;
-        tb_o_int_expected <= std_logic_vector(to_unsigned(6, N));
+        tb_o_int_expected <= N - 1; -- rebouclage de 0 vers N - 1
         wait for 20 ns;
 
         wait for 20 ns;
         wait for 15 ns;
 
-        tb_o_int_expected <= (others => '0');
+        tb_o_int_expected <= 0;
         wait for 10 ns;
 
         wait;

@@ -220,7 +220,7 @@ Le cicle des modes est le suivant (les 4 états fascilitent l'implémentation du
 
 ### 6.2. Correction du générique `N` des encodeurs
 
-Cela n'a pas encore été fait, mais on pourrait changer l'implémentation de la taille des compteurs des encodeurs en utilisant un autre générique qui correspondrait à la valeur maximale du compteur, et non pas à sa largeur en bits, cela n'a pas encore été fait.
+On a décidé de corriger le générique `N` des encodeurs pour qu'il corresponde à la valeur maximale du compteur et non pas au nombre de bits du compteur, ce qui permet d'éviter que le compteur dépasse la valeur maximale attendue, et sorte de l'écran.
 
 ## 7. Conclusion
 

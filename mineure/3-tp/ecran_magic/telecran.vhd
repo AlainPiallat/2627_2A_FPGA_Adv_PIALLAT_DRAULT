@@ -6,9 +6,6 @@ library pll;
 use pll.all;
 
 entity telecran is
-	generic (
-		N : positive := 10
-	);
     port (
         -- FPGA
         i_clk_50: in std_logic;
@@ -73,8 +70,8 @@ architecture rtl of telecran is
 	signal s_en : std_logic;
 
 	-- Signal from the encoder
-	signal s_horizontal_int : std_logic_vector(N-1 downto 0);
-	signal s_vertical_int : std_logic_vector(N-1 downto 0);
+	signal s_horizontal_int : natural range 0 to h_res - 1;
+	signal s_vertical_int : natural range 0 to v_res - 1;
 	
 	-- Signal affichage
 	signal s_is_pointed : std_logic; -- Pour l'affichage d'un point blanc à la position (r_horizontal_int, r_vertical_int)
@@ -156,7 +153,8 @@ begin
 	-- Encodeur gauche - horizontal
 	encodeur_gauche : entity work.encodeur
         generic map(
-            N => N
+			-- L'encodeur horizontal compte de 0 à h_res - 1, soit de 0 à 719
+            N => h_res
         )
         port map(
 			-- Attention, les signaux des encodeurs sont inversés pour que le mouvement soit plus intuitif
@@ -173,8 +171,8 @@ begin
 	-- Encodeur droit - vertical
 	encodeur_droit : entity work.encodeur
         generic map(
-			-- On peut se contenter de 9 bits pour l'encodeur vertical car la résolution verticale est de 480, ce qui nécessite 9 bits pour représenter les valeurs de 0 à 479
-            N => 9 
+			-- L'encodeur vertical compte de 0 à v_res - 1, soit de 0 à 479
+            N => v_res
         )
         port map(
             i_ch_a => i_right_ch_a,
@@ -238,8 +236,7 @@ begin
 				end if;
 			elsif s_en = '1' then
 				-- écriture dans la RAM à la position (s_horizontal_int, s_vertical_int)
-				s_addr_a <= to_integer(unsigned(s_horizontal_int)) * v_res 
-							+ to_integer(unsigned(s_vertical_int));
+				s_addr_a <= s_horizontal_int * v_res + s_vertical_int;
 				s_data_a <= (others => r_toggle_write(1));
 				s_we_a <= r_toggle_write(0);
 			else
@@ -258,8 +255,8 @@ begin
 
 	-- Deuxième version : affichage de la position des encodeurs sur l'écran
 	--
-	--	s_is_pointed <= '1' when (s_x_counter = to_integer(unsigned(s_horizontal_int)) 
-	--						AND s_y_counter = to_integer(unsigned(s_vertical_int))) 
+	--	s_is_pointed <= '1' when (s_x_counter = s_horizontal_int 
+	--						AND s_y_counter = s_vertical_int) 
 	--						else '0';
 	--
 	--	o_hdmi_tx_d(23 downto 0) <= (others => s_is_pointed);
@@ -267,8 +264,8 @@ begin
 	-- Troisième version : affichage de la RAM sur l'écran
 
 	-- affichage du curseur 
-	s_is_pointed <= '1' when (s_x_counter = to_integer(unsigned(s_horizontal_int)) + 1 
-						OR s_y_counter = to_integer(unsigned(s_vertical_int))) 
+	s_is_pointed <= '1' when (s_x_counter = s_horizontal_int + 1 
+						OR s_y_counter = s_vertical_int) 
 						else '0';
 
 	-- lecture dans la RAM à la position (s_x_counter, s_y_counter)

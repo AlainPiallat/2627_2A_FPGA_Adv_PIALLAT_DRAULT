@@ -4,7 +4,8 @@ use IEEE.numeric_std.all;
 
 entity encodeur is
     generic (
-        N : positive := 10
+        -- N est le nombre de valeurs du compteur (de 0 à N - 1), et non plus le nombre de bits de sortie.
+        N : positive := 1024
     );
     port (
         -- Signaux de l'encodeur
@@ -17,7 +18,7 @@ entity encodeur is
         i_rst   : in std_logic;
 
         -- Signal de sortie
-        o_int   : out std_logic_vector(N-1 downto 0)
+        o_int   : out natural range 0 to N - 1
     );
 end entity encodeur;
 
@@ -28,7 +29,7 @@ architecture rtl of encodeur is
     signal r_current_b : std_logic;
     signal r_past_b  : std_logic;
     
-    signal r_int     : natural := 0;
+    signal r_int     : natural range 0 to N - 1 := 0;
 begin
     b1_a : entity work.bascule_d
         port map(
@@ -73,14 +74,23 @@ begin
         elsif (rising_edge(i_clk)) then
             if i_en = '1' then
                 if (((i_ch_b XOR r_current_a) AND (r_current_a XOR r_past_a)) = '1') then
-                    r_int <= r_int + 1;
-                end if;
-                if (((i_ch_a XOR r_current_b) AND (r_current_b XOR r_past_b)) = '1') then
-                    r_int <= r_int - 1;
+                    -- Incrémentation, avec rebouclage de N - 1 vers 0
+                    if r_int = N - 1 then
+                        r_int <= 0;
+                    else
+                        r_int <= r_int + 1;
+                    end if;
+                elsif (((i_ch_a XOR r_current_b) AND (r_current_b XOR r_past_b)) = '1') then
+                    -- Décrémentation, avec rebouclage de 0 vers N - 1
+                    if r_int = 0 then
+                        r_int <= N - 1;
+                    else
+                        r_int <= r_int - 1;
+                    end if;
                 end if;
             end if;
         end if;
     end process;
 	 
-    o_int <= std_logic_vector(to_unsigned(r_int,N));
+    o_int <= r_int;
 end architecture rtl;
