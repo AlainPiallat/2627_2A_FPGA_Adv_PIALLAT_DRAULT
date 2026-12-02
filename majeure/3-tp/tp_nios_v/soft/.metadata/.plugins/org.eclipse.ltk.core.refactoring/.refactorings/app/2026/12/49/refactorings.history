@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;app/main.c&apos; to &apos;chenillard.c&apos;" description="Rename resource &apos;main.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="main.c" name="chenillard.c" stamp="1796215817478" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;app/main.c&apos; to &apos;niveauBulle.c&apos;" description="Rename resource &apos;main.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="main.c" name="niveauBulle.c" stamp="1796226386633" updateReferences="true"/>
+</session>

@@ -1,0 +1,35 @@
+#include <unistd.h> // for usleep
+
+#include "system.h"
+#include "altera_avalon_pio_regs.h"
+
+#include "altera_avalon_i2c.h"
+
+
+int main (void)
+{
+	alt_u8 txbuffer[0x200];
+  	alt_u8 rxbuffer[0x200];  
+  	int i;
+  	ALT_AVALON_I2C_STATUS_CODE status;
+
+	ALT_AVALON_I2C_DEV_t* i2c_dev;
+	i2c_dev = alt_avalon_i2c_open("/dev/i2c_0");
+
+	alt_avalon_i2c_master_target_set(i2c_dev,0x53);
+
+	for (i=0;i<0x10;i++) txbuffer[i+2]=i;   //some data to write
+	status=alt_avalon_i2c_master_tx(i2c_dev,txbuffer, 0x10+2, ALT_AVALON_I2C_NO_INTERRUPTS);
+	if (status!=ALT_AVALON_I2C_SUCCESS) return 1; //FAIL
+	status=alt_avalon_i2c_master_tx_rx(i2c_dev, txbuffer, 2, rxbuffer, 0x10, ALT_AVALON_I2C_NO_INTERRUPTS);
+	if (status!=ALT_AVALON_I2C_SUCCESS) return 1; //FAIL
+
+	int w =0;
+	while(1){
+		IOWR_ALTERA_AVALON_PIO_DATA(PIO_0_BASE,w);
+		w = 1 - w;
+		usleep(100000)
+	}
+
+	return 0;
+}

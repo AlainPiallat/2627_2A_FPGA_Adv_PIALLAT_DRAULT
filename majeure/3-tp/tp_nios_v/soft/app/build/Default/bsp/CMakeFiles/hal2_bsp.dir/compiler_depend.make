@@ -1954,6 +1954,8 @@ bsp/CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj: /home/drault/Documents/2G/S7/FPG
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_sys_init.h \
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_warning.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h \
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart.h \
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_fd.h \
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/linker.h \
@@ -1961,6 +1963,7 @@ bsp/CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj: /home/drault/Documents/2G/S7/FPG
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/errno.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
@@ -1971,10 +1974,57 @@ bsp/CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj: /home/drault/Documents/2G/S7/FPG
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/errno.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h \
   /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/string.h
+
+bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj: /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/linker.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/system.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/intel_niosv.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/io.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/os/alt_flag.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/os/alt_sem.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/priv/alt_alarm.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/priv/alt_busy_sleep.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/priv/alt_dev_llist.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/priv/alt_no_error.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_alarm.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_dev.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_errno.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_irq.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_stdio.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h \
+  /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdarg.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdint.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/alloca.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/errno.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/stdlib.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdint.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdio.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdlib.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_intsup.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/errno.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h \
+  /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/stdio.h
 
 bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_fd.c \
   /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/linker.h \
@@ -2251,6 +2301,12 @@ bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: /ho
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_write.c:
 
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_ioctl.c:
+
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_regs.h:
+
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_init.c:
+
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/src/alt_find_dev.c:
 
 /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdbool.h:
@@ -2321,8 +2377,6 @@ bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: /ho
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/src/alt_usleep.c:
 
-/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/intel_niosv_irq.h:
-
 /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/select.h:
 
 /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h:
@@ -2362,6 +2416,8 @@ bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: /ho
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_niosv.h:
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/intel_niosv_m_irq.h:
+
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h:
 
 /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdlib.h:
 
@@ -2429,6 +2485,10 @@ bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: /ho
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/src/alt_close.c:
 
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/intel_niosv_irq.h:
+
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h:
+
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/src/alt_dcache_flush.c:
 
 /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h:
@@ -2458,8 +2518,6 @@ bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: /ho
 /home/drault/intelFPGA/quartus/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_timeval.h:
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/sys/alt_stack.h:
-
-/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_regs.h:
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/HAL/inc/os/alt_sem.h:
 
@@ -2647,6 +2705,4 @@ bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: /ho
 
 /home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/alt_sys_init.c:
 
-/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_init.c:
-
-/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_ioctl.c:
+/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c:
