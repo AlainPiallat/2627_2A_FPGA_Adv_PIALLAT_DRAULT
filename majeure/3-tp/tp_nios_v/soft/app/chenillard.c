@@ -21,12 +21,12 @@ int main (void)
         else{
             w = w / 2;
         }
-
-        if(x == 9){
+        
+        x++;
+        if(x == 10){
             x=0;
             c = 1 -c;
         }
-        x++;
         usleep(100000);
     }
 
