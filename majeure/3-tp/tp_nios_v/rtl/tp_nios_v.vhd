@@ -58,7 +58,7 @@ begin
         pio_1_external_connection_export => s_eff,
         i2c_0_i2c_serial_sda_in => s_i2c_sda_in,
         i2c_0_i2c_serial_scl_in => s_i2c_scl_in,
-		  i2c_0_i2c_serial_sda_oe => s_i2c_sda_oe,
+		i2c_0_i2c_serial_sda_oe => s_i2c_sda_oe,
         i2c_0_i2c_serial_scl_oe => s_i2c_scl_oe
     );
 

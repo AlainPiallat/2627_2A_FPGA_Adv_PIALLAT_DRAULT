@@ -2,12 +2,12 @@
 <sch:Settings xmlns:sch="http://www.altera.com/embeddedsw/bsp/schema">
         <BspType>hal2</BspType>
         <BspVersion>default</BspVersion>
-        <BspGeneratedTimeStamp>Dec 2, 2026 5:42:28 PM</BspGeneratedTimeStamp>
-        <BspGeneratedUnixTimeStamp>1796229748763</BspGeneratedUnixTimeStamp>
+        <BspGeneratedTimeStamp>Dec 3, 2026 12:38:09 PM</BspGeneratedTimeStamp>
+        <BspGeneratedUnixTimeStamp>1796297889909</BspGeneratedUnixTimeStamp>
         <BspGeneratedLocation>/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp</BspGeneratedLocation>
         <BspSettingsFile>/home/drault/Documents/2G/S7/FPGA/Adv/2627_2A_FPGA_Adv_PIALLAT_DRAULT/majeure/3-tp/tp_nios_v/soft/bsp/settings.bsp</BspSettingsFile>
         <SopcDesignFile>../../sopc/nios.sopcinfo</SopcDesignFile>
-        <SystemFileHash>90ebdbed224622885b47403bb7234b16815d85b8cc16b79c2212efe54e7fac71</SystemFileHash>
+        <SystemFileHash>54c2898c3f4f2dc25d55a6f55b49688e40ad541a4833b9b581528891a186c076</SystemFileHash>
         <JdiFile>default</JdiFile>
         <Cpu>intel_niosv_m_0</Cpu>
         <SchemaVersion>1.9</SchemaVersion>

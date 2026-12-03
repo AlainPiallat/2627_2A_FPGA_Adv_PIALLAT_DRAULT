@@ -47,7 +47,7 @@ int main (void)
 		if (z < -200) {
 			IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE,1);
 		} else {
-			IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE,1);
+			IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE,0);
 		}
 
 		usleep(100000);

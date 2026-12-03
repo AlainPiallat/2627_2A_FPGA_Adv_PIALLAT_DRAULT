@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <EnsembleReport name="nios" kind="system" version="25.1" fabric="QSYS">
  <!-- Format version 25.1 1129 (Future versions may contain additional information.) -->
- <!-- 2026.12.02.16:58:03 -->
+ <!-- 2026.12.02.20:02:52 -->
  <!-- A collection of modules and connections -->
  <parameter name="clockCrossingAdapter">
   <type>com.altera.sopcmodel.ensemble.EClockAdapter</type>
@@ -53,7 +53,7 @@
  </parameter>
  <parameter name="generationId">
   <type>int</type>
-  <value>1796227076</value>
+  <value>1796238166</value>
   <derived>false</derived>
   <enabled>true</enabled>
   <visible>true</visible>
@@ -11706,5 +11706,5 @@ parameters are a RESULT of the module parameters. -->
   <version>25.1</version>
  </plugin>
  <reportVersion>25.1 1129</reportVersion>
- <uniqueIdentifier>98038EDB65E8000001A2377A1B10</uniqueIdentifier>
+ <uniqueIdentifier>98038EDB65E8000001A23823515A</uniqueIdentifier>
 </EnsembleReport>
